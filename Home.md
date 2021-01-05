@@ -79,6 +79,11 @@ previous experience with a RESTful API project used MYSQL and I had to figure ou
 forth without calling the database. I think that could certainly be better, and some refactoring is needed there as
 well.
 
+Installation/wiring/usage:
+Please see the wiki for wiring diagrams, photos, setup, and operating instructions. https://github.com/lbrombach/OpenHVACControl/wiki/Software-Installation-and-Usage
+
+System Operation info:
+Please see the wiki for operational summary and the control sequence diagram. https://github.com/lbrombach/OpenHVACControl/wiki/System-Operation-and-Control-Sequence
 ## Contributing, bug reports, etc:
 
 Please use the bug reporting system for bugs and feature requests. With many projects, a job, a family, I can't promise
