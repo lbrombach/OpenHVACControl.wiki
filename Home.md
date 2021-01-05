@@ -1,5 +1,7 @@
 ### Welcome to the OpenHVACControl wiki!
 
+![overview](https://github.com/lbrombach/OpenHVACControl/blob/main/images/screenshots/overview.png)
+
 ## Description
 Open HVAC Control is a project to make multi-stage and multi-zone HVAC systems more affordable and customizable. The hardware is built around a Raspberry Pi, and can replace thermostats and control damper motors for up to two stages heating, two stages cooling, and three zones. (In the future this limit should go away). The user interface is currently via web browser (HTML pages and a RESTful interface with the back end), but an accompanying Android App is on the todo list. While the system was designed around a forced air zoned system, it should work fine for zoned hydronic systems by simply using the relays to control zone valves or pumps instead of the zone dampers. It will work as well for single stage, single zone systems if you simply play and learn instead of using an off-the-shelf thermostat.
 
