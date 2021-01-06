@@ -15,6 +15,10 @@ own thermostat and motorized dampers in ductwork open and close to control the f
 
 ![Zoned System width=400](https://github.com/lbrombach/OpenHVACControl/blob/main/images/zonedSystem.jpeg)  
 
+### Some Cautionary Notes:  
+### This project and the content here is not meant to be a tutorial on designing and installing a complete, zoned system. Nor is the above image a complete representation of the system, but rather a "this is the general idea" image. Simply placing dampers wherever you wish to create zones can lead to inadequate performance, equipment damage due to overheating, freezing up, excessive duct pressure, and more. This system was first designed and written for a professionally designed furnace/air/duct/damper system in which the dangers of closing off too much airflow have been handled in the design of that system, and this controller does not. 
+### ***Do not build or install this system (either the hardware or software) if you are unwilling to hold the author and contributors harmless and accept the risks as your own, and acknowledge that you are solely liable for all damages to person or property. ***
+
 ## Purpose/Motivation:
 
 Commercially available equipment controllers for these systems are available, but very expensive - especially if the
