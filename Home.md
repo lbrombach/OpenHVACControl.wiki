@@ -88,8 +88,8 @@ Please see the wiki for wiring diagrams, photos, setup, and operating instructio
 
 ## System Operation info:
 Please see the wiki for operational summary and the control sequence diagram. https://github.com/lbrombach/OpenHVACControl/wiki/System-Operation-and-Control-Sequence
-## Contributing, bug reports, etc:
 
+## Contributing, bug reports, etc:
 Please use the bug reporting system for bugs and feature requests. With many projects, a job, a family, I can't promise
 to get to feature requests very quickly, but am definitely listening for feedback to make improvements. I am open to
-pull requests if you'd like to contribute. 
+pull requests if you'd like to contribute. I can be contacted by email at lbrombach2@gmail.com. 
