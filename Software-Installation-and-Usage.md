@@ -3,7 +3,7 @@
 1. Build and wire your system (see the hardware page)
 
    1.1 You can use the operating system of your choice, but I used the latest Raspberry Pi OS you can find
-   here: https://www.raspberrypi.org/software/
+   here: https://www.raspberrypi.org/software/  
    1.2 set that up as usual, but make sure to use the config program (`sudo raspi-config` from a terminal) make sure you
    select autologin and autoboot to the Desktop GUI. Under interfaces, make sure you enable at least ssh and one-wire.
 
